@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SthellaCupcake | Dulzura Artesanal</title>
+    <meta
+      name="description"
+      content="Cupcakes, tortas y postres artesanales hechos con amor en SthellaCupcake."
+    />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <script defer src="scripts/main.js"></script>
+  </head>
+
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="#inicio" class="logo">SthellaCupcake</a>
+        <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#pedidos">Pedidos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ===== INICIO ===== -->
+    <section id="inicio" class="hero container">
+      <h1>El arte de endulzar momentos</h1>
+      <p>Cupcakes y postres artesanales hechos con amor</p>
+      <a href="#productos" class="btn btn-primary">Ver productos</a>
+    </section>
+
+    <!-- ===== PRODUCTOS ===== -->
+    <section id="productos" class="productos container">
+      <h2>Nuestros Productos</h2>
+      <div class="grid-productos">
+        <article class="producto">
+          <img src="images/cupcake1.jpg" alt="Cupcake artesanal" />
+          <h3>Cupcakes</h3>
+          <p>Sabores únicos y decoraciones personalizadas.</p>
+        </article>
+        <article class="producto">
+          <img src="images/torta1.jpg" alt="Torta artesanal" />
+          <h3>Tortas</h3>
+          <p>Perfectas para tus celebraciones especiales.</p>
+        </article>
+        <article class="producto">
+          <img src="images/postre1.jpg" alt="Postre artesanal" />
+          <h3>Postres</h3>
+          <p>Delicias dulces para consentirte cualquier día.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== PEDIDOS ===== -->
+    <section id="pedidos" class="pedidos container">
+      <h2>Pedidos Personalizados</h2>
+      <p>Cuéntanos tu idea y te enviaremos una cotización.</p>
+      <form id="pedido-form">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="detalle">Detalle del pedido:</label>
+        <textarea id="detalle" name="detalle" required></textarea>
+
+        <button type="submit" class="btn btn-secondary">Enviar pedido</button>
+      </form>
+    </section>
+
+    <!-- ===== NOSOTROS ===== -->
+    <section id="nosotros" class="nosotros container">
+      <h2>Sobre Nosotros</h2>
+      <p>
+        En SthellaCupcake creemos en el poder de lo artesanal. Cada producto es
+        una muestra de amor, creatividad y dedicación.
+      </p>
+      <img src="images/nosotros.jpg" alt="Equipo SthellaCupcake" />
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="contacto container">
+      <h2>Contáctanos</h2>
+      <ul>
+        <li><strong>WhatsApp:</strong> +57 300 000 0000</li>
+        <li><strong>Correo:</strong> contacto@sthellacupcake.com</li>
+        <li>
+          <strong>Instagram:</strong>
+          <a href="https://instagram.com/sthellacupcake">@sthellacupcake</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <p>© 2025 SthellaCupcake. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
